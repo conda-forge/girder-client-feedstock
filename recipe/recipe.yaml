@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: girder-client
-  version: "5.0.27"
+  version: "5.0.28"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 876587f302de655eba62908a8bf380751094199b1db2d0b20719b19b318f9a44
+  sha256: 6449e7d22a84c0e18ab31afb77f8f7fd4f0dbbba0b8bd061c3003f903eef9a9b
 
 build:
   number: 0
